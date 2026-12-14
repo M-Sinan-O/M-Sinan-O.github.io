@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Mehmet Sinan Oruc"
   avatar           : "profile.png"
-  bio              : "Phd"
-  location         : "<a href='https://goo.gl/maps/pQZ1r8gesChqVESg6'>Location</a>"
+  bio              : "Lecturer | Biomedical Imaging and Machine Learning"
+  location         : "https://goo.gl/maps/pQZ1r8gesChqVESg6"
   employer         :
   googlescholar    : "https://scholar.google.com.tr/citations?hl=tr&user=XLHzgMQAAAAJ"
   email            : "sinanoruc91@hotmail.com"
@@ -101,7 +101,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/mehmet-sinan-oru%C3%A7-62831ba0/"
+  linkedin         : "mehmet-sinan-oru%C3%A7-62831ba0"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :
